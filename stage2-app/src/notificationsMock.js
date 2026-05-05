@@ -1,0 +1,88 @@
+const sampleNotifications = [
+  {
+    id: '1',
+    title: 'Placement offer update',
+    body: 'Your placement offer has been approved. Please review the offer letter.',
+    notification_type: 'placement',
+    created_at: new Date(Date.now() - 1000 * 60 * 6).toISOString(),
+  },
+  {
+    id: '2',
+    title: 'Exam results published',
+    body: 'Semester grades are available on the student portal.',
+    notification_type: 'result',
+    created_at: new Date(Date.now() - 1000 * 60 * 40).toISOString(),
+  },
+  {
+    id: '3',
+    title: 'Workshop reminder',
+    body: 'Resume workshop starts at 4:00 PM in Hall C.',
+    notification_type: 'event',
+    created_at: new Date(Date.now() - 1000 * 60 * 90).toISOString(),
+  },
+  {
+    id: '4',
+    title: 'Placement interview scheduled',
+    body: 'Interview confirmed for Monday with the campus recruiter.',
+    notification_type: 'placement',
+    created_at: new Date(Date.now() - 1000 * 60 * 18).toISOString(),
+  },
+  {
+    id: '5',
+    title: 'Assignment grade available',
+    body: 'Your project assignment score has been posted.',
+    notification_type: 'result',
+    created_at: new Date(Date.now() - 1000 * 60 * 70).toISOString(),
+  },
+  {
+    id: '6',
+    title: 'Campus festival tonight',
+    body: 'Don’t miss the cultural fest at the main auditorium.',
+    notification_type: 'event',
+    created_at: new Date(Date.now() - 1000 * 60 * 150).toISOString(),
+  },
+  {
+    id: '7',
+    title: 'Offer deadline approaching',
+    body: 'Accept the placement offer before midnight to secure your spot.',
+    notification_type: 'placement',
+    created_at: new Date(Date.now() - 1000 * 60 * 22).toISOString(),
+  },
+  {
+    id: '8',
+    title: 'Quiz results are live',
+    body: 'View your latest quiz result and instructor comments.',
+    notification_type: 'result',
+    created_at: new Date(Date.now() - 1000 * 60 * 110).toISOString(),
+  },
+  {
+    id: '9',
+    title: 'Mentorship session',
+    body: 'Mentorship round starts at 5 PM in Room 105.',
+    notification_type: 'event',
+    created_at: new Date(Date.now() - 1000 * 60 * 25).toISOString(),
+  },
+  {
+    id: '10',
+    title: 'Placement orientation',
+    body: 'Orientation for selected students begins tomorrow.',
+    notification_type: 'placement',
+    created_at: new Date(Date.now() - 1000 * 60 * 45).toISOString(),
+  },
+  {
+    id: '11',
+    title: 'Final result released',
+    body: 'Final exam result is now available for download.',
+    notification_type: 'result',
+    created_at: new Date(Date.now() - 1000 * 60 * 260).toISOString(),
+  },
+  {
+    id: '12',
+    title: 'Community networking event',
+    body: 'Participate in the alumni networking session tomorrow.',
+    notification_type: 'event',
+    created_at: new Date(Date.now() - 1000 * 60 * 10).toISOString(),
+  },
+];
+
+export default sampleNotifications;
